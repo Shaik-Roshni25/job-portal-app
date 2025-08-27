@@ -1,95 +1,108 @@
-# Job Portal App with MERN Stack
+Job Portal Web Application (MERN Stack)
 
-A comprehensive job portal application built using the MERN (MongoDB, Express.js, React.js, Node.js) stack. This application allows users to browse job listings, apply for jobs, and manage their applications seamlessly.
+Developed by Roshni
 
-## Features
+A full-stack Job Portal application built using the MERN stack (MongoDB, Express.js, React.js, Node.js). Users can browse and apply for jobs, while employers can post job listings and manage applications. This is a customized version showcasing my full-stack development skills.
 
-- **User Authentication:** Secure authentication using JWT (JSON Web Tokens) for both job seekers and employers.
-- **Job Listings:** Browse through a wide range of job listings fetched from MongoDB.
-- **Application Management:** Job seekers can manage their job applications, and employers can view and manage received applications.
-- **Responsive Design:** Ensures a seamless experience across all devices.
+Features
 
-## Technologies Used
+User Authentication: Secure login/signup using JWT for both job seekers and employers
 
-- **Frontend:** React.js, React Router, Bootstrap
-- **Backend:** Node.js, Express.js, MongoDB
-- **Authentication:** JWT (JSON Web Tokens), Bcrypt (for password hash)
-- **Image Upload:** Cloudinary for storing and managing uploaded images
-- **Deployment:** Vercel (frontend), Render(backend), MongoDB Atlas (database)
+Job Listings: Browse, search, and filter jobs
 
-## Getting Started
+Application Management: Track applications as a job seeker; manage applicants as an employer
 
-To get a local copy up and running follow these simple steps.
+Responsive Design: Works on desktop and mobile
 
-### Prerequisites
+Image Upload: Employers can upload company logos using Cloudinary
 
-- Node.js installed on your machine with latest version or v22.2.0 above
-- MongoDB Atlas account (or local MongoDB server)
-- Cloudinary account for image storage
+Deployment: Frontend hosted on Vercel, backend hosted on Render
 
-### Installation
+Technologies Used
 
-1. Clone the repo:
-   ```sh
-   git clone https://github.com/exclusiveabhi/react-job-portal.git
-   ```
-2. Install NPM packages:
+Frontend: React.js, React Router, Bootstrap
 
-   ```sh
-   cd react-job-portal
-   cd backend
-   npm install
-   cd..
-   cd frontend
-   npm install
-   ```
+Backend: Node.js, Express.js
 
-3. ## If you don't want to change the`.env` credentials skip step 4 and move to step 5.
+Database: MongoDB Atlas
 
-4. Set up environment variables:
+Authentication: JWT, Bcrypt
 
-   - Create a `config.env` file after creating a `config folder` in the backend directory, containing the following variables:
+Image Upload: Cloudinary
 
-   ```env
-   PORT=
-   CLOUDINARY_API_KEY=
-   CLOUDINARY_API_SECRET=
-   CLOUDINARY_CLOUD_NAME=
-   FRONTEND_URL=
-   DB_URL=
-   JWT_SECRET_KEY=
-   JWT_EXPIRE=
-   COOKIE_EXPIRE=
-   ```
+Deployment: Vercel (frontend), Render (backend)
 
-   Replace each value with your specific configuration details.
+My Contributions / Customizations
 
-5. Run the application backend (make sure you are in `/backend` directory) :
+Set up and ran the project locally
 
-   ```sh
-   node server.js
-   ```
+Improved UI/UX with Bootstrap and responsive tweaks
 
-6. Run the application frontend (make sure you are in `/frontend` directory) :
-   ```sh
-   npm run dev
-   ```
-7. Open your browser and navigate to `http://localhost:5173` to view the app.
+Configured full CRUD operations for jobs and applications
 
-## Contributing
+Deployed frontend on Vercel and backend on Render
 
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+Gained hands-on experience with MERN stack, JWT authentication, and cloud deployment
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request (`we will merge within 24 hour`)
+Getting Started
+Prerequisites
 
-## Please give a star ⭐ to the repository if you like it.
+Node.js v22.2.0 or above
 
-## Contact
+MongoDB Atlas account (or local MongoDB)
 
-Abhishek Rajput - [GitHub](https://github.com/exclusiveabhi)
+Cloudinary account
 
-Project Link: [https://github.com/exclusiveabhi/react-job-portal.git](https://github.com/exclusiveabhi/react-job-portal.git)
+Installation
+
+Clone the repo:
+
+git clone https://github.com/<YourUsername>/job-portal-app.git
+cd job-portal-app
+
+
+Install backend dependencies:
+
+cd backend
+npm install
+
+
+Install frontend dependencies:
+
+cd ../frontend
+npm install
+
+
+Set up environment variables in backend/config/config.env:
+
+PORT=4000
+FRONTEND_URL=http://localhost:5173
+DB_URL=<your MongoDB connection string>
+JWT_SECRET_KEY=<your secret key>
+JWT_EXPIRE=7d
+COOKIE_EXPIRE=7
+CLOUDINARY_CLOUD_NAME=<Cloudinary cloud name>
+CLOUDINARY_API_KEY=<Cloudinary API key>
+CLOUDINARY_API_SECRET=<Cloudinary API secret>
+
+
+Start backend server:
+
+cd ../backend
+node server.js
+
+
+Start frontend server:
+
+cd ../frontend
+npm run dev
+
+
+Open browser at http://localhost:5173
+
+Contact
+
+Roshni
+GitHub: https://github.com/<YourUsername>
+
+Original Project Credit: Abhishek Rajput
