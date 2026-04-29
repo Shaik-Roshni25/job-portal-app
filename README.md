@@ -105,4 +105,3 @@ Contact
 Roshni
 GitHub: https://github.com/<YourUsername>
 
-Original Project Credit: Abhishek Rajput
